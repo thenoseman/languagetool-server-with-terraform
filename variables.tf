@@ -5,7 +5,7 @@ variable "languagetool_docker_image" {
 
 variable "languagetool_docker_image_tag" {
   type    = string
-  default = "6.7-7"
+  default = "6.8-2"
 }
 
 variable "languages" {
